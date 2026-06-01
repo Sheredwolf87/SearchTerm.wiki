@@ -1,0 +1,3 @@
+Welcome to the SearchTerm wiki!
+
+Here you can find info on how to properly format and create the .ini files used to load search engines into SearchTerm 
