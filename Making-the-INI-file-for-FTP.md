@@ -1,5 +1,5 @@
-To create a ini file for a ftp server is similar to a search engine but does introduce new sections and currently does not support the [META] section of the file 
+To create a ini file for a ftp server is similar to a search engine but does introduce new sections and ~~currently does not support the [META] section of the file~~ as of version 1.2 the META Section is enabled for FTP/FTPS
 
 the [MAIN] section is similar in the url key enter the url for the value and then for the port enter the port for your ftp server (Usually 21) as the value 
 
-then create a new section [AUTH] this will be used for making the username and password currently SearchTerm only supports Basic Authentication (Username and Password) or Anonymous Authentication (no username or password) for basic make a key titled user for the username and password for the password then save your ini file
+then create a new section [AUTH] this will be used for making the username and password and also is your server supports SSL/TLS currently SearchTerm only supports Basic Authentication (Username and Password) or Anonymous Authentication (no username or password) for basic make a key titled user for the username and password for the password then save your ini file then create a key called is_FTPS and if your using plain FTP set it to False and if using FTPS set it True if you do not set it SearchTerm Defaults to Plain FTP
